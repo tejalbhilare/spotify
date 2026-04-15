@@ -1,0 +1,410 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:2:1-33:12
+INJECTED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:2:1-33:12
+INJECTED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:2:1-33:12
+INJECTED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:2:1-33:12
+MERGED from [androidx.media3:media3-extractor:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\f9cd5d158bdc288e5294e2d5410bd18e\transformed\media3-extractor-1.5.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-container:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b304e22533fc03fedb94e9094999cf0c\transformed\media3-container-1.5.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-datasource:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b5e0db6a0a2b248cf1d3b2418becc6ae\transformed\media3-datasource-1.5.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-decoder:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c851cf28d6d6b0a7f8704a0fdc0d6f73\transformed\media3-decoder-1.5.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-database:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c111f3fb9ad1e325ca0d5b6d8069f221\transformed\media3-database-1.5.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-common:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\caea855eac3a0520f74b12319f6862ea\transformed\media3-common-1.5.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-exoplayer:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\f8aed446c6af8e3bf09b05cf86a2b82d\transformed\media3-exoplayer-1.5.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.navigation:navigation-common:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\e9e9084b5e4c9506b033f73d0cda5585\transformed\navigation-common-2.8.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ffc529e217339cc32dcde785317551fa\transformed\navigation-runtime-2.8.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\964322177a97096c0e755afb9483e19e\transformed\navigation-common-ktx-2.8.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\dd5fb713834ca26452227bc71187c9af\transformed\navigation-runtime-ktx-2.8.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\6be3aa4fb1505409ab3a273ec0d5ef01\transformed\navigation-compose-2.8.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9a429a6953a88b5a5a77663254ba3a22\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil-compose:2.7.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\0d813a197d7666d6ed71cb95526dd78c\transformed\coil-compose-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\bfa78b4f37aae50f8dbad60dee6172fa\transformed\coil-compose-base-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.7.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\f443e21361e17b40b12ee0fd5bc78b53\transformed\coil-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.7.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b072ebbad2c874480e8a2875cc94f2e1\transformed\coil-base-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\55e3d668d291fdd49f1a705a212d4124\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\2959c576a46b5b690382448625d15015\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9f55d8403607c4b6ef30210f40f63341\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\7482f32414ccf6c2462d1507d22489c7\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\803ddbabf94ff68b53a6eb30952436e7\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ddac267aca446a1e2ef25fa58549009f\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\0f779cad283876a885b410c6c4a0c064\transformed\ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\e12535d4eb33652ae39a1e504829774e\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\4a4ca590bbea96e9d2c0d909b34ad3a0\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\17c1f557aa3a6a7b3fef874ea487b960\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b0f378cf193a5c566624d41110992fdf\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\3128214c3f7b9cef8e3d1d7f8a75f607\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\6c1f2a0dd2ed9dee2465e436f9c13f1d\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\05169f1f2bcb05bb376740cb2ddcb0f6\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\0e88ec50560d307247754d1cf5a86fc8\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b2c504c0b278bd3946ef735d4d22bb67\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\90435440b0e0fc9a6aeb4bda985167a3\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\0af0659627380d809e6789a196fb97f3\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\021c0272c4adc5f8bece79fdf0b55197\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\06579696c64dfbeed4b207b49d34bc69\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\cae99d4144ed3ec13932288232808eb1\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\654815942d2ddb89ba6e579491e43e14\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\118306b3469cb5e8f54c779af06c0909\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\252341aa7b5b7be5dee480db26510724\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\56abb97935e1004a84b3c657910c14f7\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c10cd11f143c3e2389e7e8945b4567d6\transformed\material-icons-extended-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\617e849909a679bae6eacf1ae005dcb3\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\7cb2780f8ad99434d63bdfdb5c559fdb\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\a62a83f171a4ae38a99f3e9de1f87c7b\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\131020af20ff45652335f84d5f5924e8\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ed452755a8b7f170eb9f8e1e764aad56\transformed\activity-compose-1.9.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b1fd2663b65a3f77b956833ba842c8b1\transformed\activity-ktx-1.9.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ad102cfda9d0b813842fe01450a4faa8\transformed\activity-1.9.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\49008807f884896273d434d7d4103482\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\fd08d93f81417d496053eabb345a8111\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\836082dfc24def6e35707a21d7a1b522\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\6b5a92d62f73f2b600770ee3d87dfcdc\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\214855823746fabfcdb1ba27162f58c4\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\d8ae8ce7ae3c3263fbc892164f9bf201\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\dc91117aa2fbd3049dcd9cf397af9cf7\transformed\core-ktx-1.15.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\31eff3eee68b339f78af2d59f433acc6\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\309ef62ab11915682b88d7ebe06b9ca9\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\2d7b11aca737a5d20bad99d4fc6caed2\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ed86b492e5a3115e91c25384e11b8623\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c83c99703e1789fe5627bc41470ad91f\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\dc13f04d35a21fb5dbb1ebc9811b8d24\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b42dff0415b83969b050b4a2e77edad7\transformed\exifinterface-1.3.7\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\af0944da9fd2d77f2a1f371a40f5ce95\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c0ea11de975943518f7e6511351a8f95\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from C:\spotify\spotify\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\spotify\spotify\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\spotify\spotify\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:6:5-67
+	android:name
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:6:22-64
+uses-permission#android.permission.READ_MEDIA_AUDIO
+ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:7:5-74
+	android:name
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:7:22-72
+application
+ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:9:5-31:19
+INJECTED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:9:5-31:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\05169f1f2bcb05bb376740cb2ddcb0f6\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\05169f1f2bcb05bb376740cb2ddcb0f6\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\a62a83f171a4ae38a99f3e9de1f87c7b\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\a62a83f171a4ae38a99f3e9de1f87c7b\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\131020af20ff45652335f84d5f5924e8\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\131020af20ff45652335f84d5f5924e8\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\309ef62ab11915682b88d7ebe06b9ca9\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\309ef62ab11915682b88d7ebe06b9ca9\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ed86b492e5a3115e91c25384e11b8623\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ed86b492e5a3115e91c25384e11b8623\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\spotify\spotify\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:16:9-35
+	android:label
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:14:9-41
+	android:fullBackupContent
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:12:9-54
+	android:roundIcon
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:15:9-54
+	tools:targetApi
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:19:9-29
+	android:icon
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:13:9-43
+	android:allowBackup
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:10:9-35
+	android:theme
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:18:9-45
+	android:dataExtractionRules
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:11:9-65
+	android:usesCleartextTraffic
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:17:9-44
+activity#com.example.spotify.MainActivity
+ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:21:9-30:20
+	android:label
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:24:13-45
+	android:exported
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:23:13-36
+	android:theme
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:25:13-49
+	android:name
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:22:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:26:13-29:29
+action#android.intent.action.MAIN
+ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:27:17-69
+	android:name
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:27:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:28:17-77
+	android:name
+		ADDED from C:\spotify\spotify\app\src\main\AndroidManifest.xml:28:27-74
+uses-sdk
+INJECTED from C:\spotify\spotify\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\spotify\spotify\app\src\main\AndroidManifest.xml
+INJECTED from C:\spotify\spotify\app\src\main\AndroidManifest.xml
+MERGED from [androidx.media3:media3-extractor:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\f9cd5d158bdc288e5294e2d5410bd18e\transformed\media3-extractor-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\f9cd5d158bdc288e5294e2d5410bd18e\transformed\media3-extractor-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b304e22533fc03fedb94e9094999cf0c\transformed\media3-container-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b304e22533fc03fedb94e9094999cf0c\transformed\media3-container-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b5e0db6a0a2b248cf1d3b2418becc6ae\transformed\media3-datasource-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b5e0db6a0a2b248cf1d3b2418becc6ae\transformed\media3-datasource-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c851cf28d6d6b0a7f8704a0fdc0d6f73\transformed\media3-decoder-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c851cf28d6d6b0a7f8704a0fdc0d6f73\transformed\media3-decoder-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c111f3fb9ad1e325ca0d5b6d8069f221\transformed\media3-database-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c111f3fb9ad1e325ca0d5b6d8069f221\transformed\media3-database-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\caea855eac3a0520f74b12319f6862ea\transformed\media3-common-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\caea855eac3a0520f74b12319f6862ea\transformed\media3-common-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\f8aed446c6af8e3bf09b05cf86a2b82d\transformed\media3-exoplayer-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\f8aed446c6af8e3bf09b05cf86a2b82d\transformed\media3-exoplayer-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\e9e9084b5e4c9506b033f73d0cda5585\transformed\navigation-common-2.8.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\e9e9084b5e4c9506b033f73d0cda5585\transformed\navigation-common-2.8.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ffc529e217339cc32dcde785317551fa\transformed\navigation-runtime-2.8.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ffc529e217339cc32dcde785317551fa\transformed\navigation-runtime-2.8.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\964322177a97096c0e755afb9483e19e\transformed\navigation-common-ktx-2.8.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\964322177a97096c0e755afb9483e19e\transformed\navigation-common-ktx-2.8.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\dd5fb713834ca26452227bc71187c9af\transformed\navigation-runtime-ktx-2.8.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\dd5fb713834ca26452227bc71187c9af\transformed\navigation-runtime-ktx-2.8.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\6be3aa4fb1505409ab3a273ec0d5ef01\transformed\navigation-compose-2.8.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.4] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\6be3aa4fb1505409ab3a273ec0d5ef01\transformed\navigation-compose-2.8.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9a429a6953a88b5a5a77663254ba3a22\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9a429a6953a88b5a5a77663254ba3a22\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\0d813a197d7666d6ed71cb95526dd78c\transformed\coil-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\0d813a197d7666d6ed71cb95526dd78c\transformed\coil-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\bfa78b4f37aae50f8dbad60dee6172fa\transformed\coil-compose-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\bfa78b4f37aae50f8dbad60dee6172fa\transformed\coil-compose-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\f443e21361e17b40b12ee0fd5bc78b53\transformed\coil-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\f443e21361e17b40b12ee0fd5bc78b53\transformed\coil-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b072ebbad2c874480e8a2875cc94f2e1\transformed\coil-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b072ebbad2c874480e8a2875cc94f2e1\transformed\coil-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\55e3d668d291fdd49f1a705a212d4124\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\55e3d668d291fdd49f1a705a212d4124\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\2959c576a46b5b690382448625d15015\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\2959c576a46b5b690382448625d15015\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9f55d8403607c4b6ef30210f40f63341\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9f55d8403607c4b6ef30210f40f63341\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\7482f32414ccf6c2462d1507d22489c7\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\7482f32414ccf6c2462d1507d22489c7\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\803ddbabf94ff68b53a6eb30952436e7\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\803ddbabf94ff68b53a6eb30952436e7\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ddac267aca446a1e2ef25fa58549009f\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ddac267aca446a1e2ef25fa58549009f\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\0f779cad283876a885b410c6c4a0c064\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\0f779cad283876a885b410c6c4a0c064\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\e12535d4eb33652ae39a1e504829774e\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\e12535d4eb33652ae39a1e504829774e\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\4a4ca590bbea96e9d2c0d909b34ad3a0\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\4a4ca590bbea96e9d2c0d909b34ad3a0\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\17c1f557aa3a6a7b3fef874ea487b960\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\17c1f557aa3a6a7b3fef874ea487b960\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b0f378cf193a5c566624d41110992fdf\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b0f378cf193a5c566624d41110992fdf\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\3128214c3f7b9cef8e3d1d7f8a75f607\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\3128214c3f7b9cef8e3d1d7f8a75f607\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\6c1f2a0dd2ed9dee2465e436f9c13f1d\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\6c1f2a0dd2ed9dee2465e436f9c13f1d\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\05169f1f2bcb05bb376740cb2ddcb0f6\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\05169f1f2bcb05bb376740cb2ddcb0f6\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\0e88ec50560d307247754d1cf5a86fc8\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\0e88ec50560d307247754d1cf5a86fc8\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b2c504c0b278bd3946ef735d4d22bb67\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b2c504c0b278bd3946ef735d4d22bb67\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\90435440b0e0fc9a6aeb4bda985167a3\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\90435440b0e0fc9a6aeb4bda985167a3\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\0af0659627380d809e6789a196fb97f3\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\0af0659627380d809e6789a196fb97f3\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\021c0272c4adc5f8bece79fdf0b55197\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\021c0272c4adc5f8bece79fdf0b55197\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\06579696c64dfbeed4b207b49d34bc69\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\06579696c64dfbeed4b207b49d34bc69\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\cae99d4144ed3ec13932288232808eb1\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\cae99d4144ed3ec13932288232808eb1\transformed\lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\654815942d2ddb89ba6e579491e43e14\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\654815942d2ddb89ba6e579491e43e14\transformed\lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\118306b3469cb5e8f54c779af06c0909\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\118306b3469cb5e8f54c779af06c0909\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\252341aa7b5b7be5dee480db26510724\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\252341aa7b5b7be5dee480db26510724\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\56abb97935e1004a84b3c657910c14f7\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\56abb97935e1004a84b3c657910c14f7\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c10cd11f143c3e2389e7e8945b4567d6\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c10cd11f143c3e2389e7e8945b4567d6\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\617e849909a679bae6eacf1ae005dcb3\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\617e849909a679bae6eacf1ae005dcb3\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\7cb2780f8ad99434d63bdfdb5c559fdb\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\7cb2780f8ad99434d63bdfdb5c559fdb\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\a62a83f171a4ae38a99f3e9de1f87c7b\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\a62a83f171a4ae38a99f3e9de1f87c7b\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\131020af20ff45652335f84d5f5924e8\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\131020af20ff45652335f84d5f5924e8\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ed452755a8b7f170eb9f8e1e764aad56\transformed\activity-compose-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ed452755a8b7f170eb9f8e1e764aad56\transformed\activity-compose-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b1fd2663b65a3f77b956833ba842c8b1\transformed\activity-ktx-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b1fd2663b65a3f77b956833ba842c8b1\transformed\activity-ktx-1.9.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ad102cfda9d0b813842fe01450a4faa8\transformed\activity-1.9.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ad102cfda9d0b813842fe01450a4faa8\transformed\activity-1.9.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\49008807f884896273d434d7d4103482\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\49008807f884896273d434d7d4103482\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\fd08d93f81417d496053eabb345a8111\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\fd08d93f81417d496053eabb345a8111\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\836082dfc24def6e35707a21d7a1b522\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\836082dfc24def6e35707a21d7a1b522\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\6b5a92d62f73f2b600770ee3d87dfcdc\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\6b5a92d62f73f2b600770ee3d87dfcdc\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\214855823746fabfcdb1ba27162f58c4\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\214855823746fabfcdb1ba27162f58c4\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\d8ae8ce7ae3c3263fbc892164f9bf201\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\d8ae8ce7ae3c3263fbc892164f9bf201\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\dc91117aa2fbd3049dcd9cf397af9cf7\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\dc91117aa2fbd3049dcd9cf397af9cf7\transformed\core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\31eff3eee68b339f78af2d59f433acc6\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\31eff3eee68b339f78af2d59f433acc6\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\309ef62ab11915682b88d7ebe06b9ca9\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\309ef62ab11915682b88d7ebe06b9ca9\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\2d7b11aca737a5d20bad99d4fc6caed2\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\2d7b11aca737a5d20bad99d4fc6caed2\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ed86b492e5a3115e91c25384e11b8623\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\ed86b492e5a3115e91c25384e11b8623\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.runtime:runtime-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c83c99703e1789fe5627bc41470ad91f\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c83c99703e1789fe5627bc41470ad91f\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\dc13f04d35a21fb5dbb1ebc9811b8d24\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\dc13f04d35a21fb5dbb1ebc9811b8d24\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b42dff0415b83969b050b4a2e77edad7\transformed\exifinterface-1.3.7\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\b42dff0415b83969b050b4a2e77edad7\transformed\exifinterface-1.3.7\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\af0944da9fd2d77f2a1f371a40f5ce95\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\af0944da9fd2d77f2a1f371a40f5ce95\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c0ea11de975943518f7e6511351a8f95\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\c0ea11de975943518f7e6511351a8f95\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\spotify\spotify\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\spotify\spotify\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.media3:media3-common:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\caea855eac3a0520f74b12319f6862ea\transformed\media3-common-1.5.0\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\f8aed446c6af8e3bf09b05cf86a2b82d\transformed\media3-exoplayer-1.5.0\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\f8aed446c6af8e3bf09b05cf86a2b82d\transformed\media3-exoplayer-1.5.0\AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [androidx.media3:media3-common:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\caea855eac3a0520f74b12319f6862ea\transformed\media3-common-1.5.0\AndroidManifest.xml:22:22-76
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\05169f1f2bcb05bb376740cb2ddcb0f6\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\05169f1f2bcb05bb376740cb2ddcb0f6\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\309ef62ab11915682b88d7ebe06b9ca9\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\309ef62ab11915682b88d7ebe06b9ca9\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\05169f1f2bcb05bb376740cb2ddcb0f6\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\05169f1f2bcb05bb376740cb2ddcb0f6\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\05169f1f2bcb05bb376740cb2ddcb0f6\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\a62a83f171a4ae38a99f3e9de1f87c7b\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\a62a83f171a4ae38a99f3e9de1f87c7b\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\a62a83f171a4ae38a99f3e9de1f87c7b\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:24:13-63
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\131020af20ff45652335f84d5f5924e8\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\131020af20ff45652335f84d5f5924e8\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\131020af20ff45652335f84d5f5924e8\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+permission#com.example.spotify.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.spotify.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92

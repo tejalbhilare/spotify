@@ -1,0 +1,160 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.spotify"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- PERMISSION GOES HERE (Outside application) -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+13-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:7:5-74
+13-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:7:22-72
+14    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+14-->[androidx.media3:media3-common:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\caea855eac3a0520f74b12319f6862ea\transformed\media3-common-1.5.0\AndroidManifest.xml:22:5-79
+14-->[androidx.media3:media3-common:1.5.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\caea855eac3a0520f74b12319f6862ea\transformed\media3-common-1.5.0\AndroidManifest.xml:22:22-76
+15
+16    <permission
+16-->[androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+17        android:name="com.example.spotify.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.example.spotify.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:9:5-31:19
+23        android:allowBackup="true"
+23-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:10:9-35
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.15.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\86924888674b3613b86ff6c8513b08d4\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+25        android:dataExtractionRules="@xml/data_extraction_rules"
+25-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:11:9-65
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:fullBackupContent="@xml/backup_rules"
+28-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:12:9-54
+29        android:icon="@mipmap/ic_launcher"
+29-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:13:9-43
+30        android:label="@string/app_name"
+30-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:14:9-41
+31        android:roundIcon="@mipmap/ic_launcher_round"
+31-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:15:9-54
+32        android:supportsRtl="true"
+32-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:16:9-35
+33        android:testOnly="true"
+34        android:theme="@style/Theme.Spotify"
+34-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:18:9-45
+35        android:usesCleartextTraffic="true" >
+35-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:17:9-44
+36        <activity
+36-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:21:9-30:20
+37            android:name="com.example.spotify.MainActivity"
+37-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:22:13-41
+38            android:exported="true"
+38-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:23:13-36
+39            android:label="@string/app_name"
+39-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:24:13-45
+40            android:theme="@style/Theme.Spotify" >
+40-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:25:13-49
+41            <intent-filter>
+41-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:26:13-29:29
+42                <action android:name="android.intent.action.MAIN" />
+42-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:27:17-69
+42-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:27:25-66
+43
+44                <category android:name="android.intent.category.LAUNCHER" />
+44-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:28:17-77
+44-->C:\spotify\spotify\app\src\main\AndroidManifest.xml:28:27-74
+45            </intent-filter>
+46        </activity>
+47
+48        <provider
+48-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+49            android:name="androidx.startup.InitializationProvider"
+49-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+50            android:authorities="com.example.spotify.androidx-startup"
+50-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+51            android:exported="false" >
+51-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+52            <meta-data
+52-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+53                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+53-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+54                android:value="androidx.startup" />
+54-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\870badc86fdcfb4ea545098bf0c72c34\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+55            <meta-data
+55-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\05169f1f2bcb05bb376740cb2ddcb0f6\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+56                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+56-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\05169f1f2bcb05bb376740cb2ddcb0f6\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+57                android:value="androidx.startup" />
+57-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\05169f1f2bcb05bb376740cb2ddcb0f6\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+58            <meta-data
+58-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+59                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+59-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+60                android:value="androidx.startup" />
+60-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+61        </provider>
+62
+63        <activity
+63-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\a62a83f171a4ae38a99f3e9de1f87c7b\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:23:9-25:39
+64            android:name="androidx.activity.ComponentActivity"
+64-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\a62a83f171a4ae38a99f3e9de1f87c7b\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:24:13-63
+65            android:exported="true" />
+65-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\a62a83f171a4ae38a99f3e9de1f87c7b\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:25:13-36
+66        <activity
+66-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\131020af20ff45652335f84d5f5924e8\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+67            android:name="androidx.compose.ui.tooling.PreviewActivity"
+67-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\131020af20ff45652335f84d5f5924e8\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+68            android:exported="true" />
+68-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\131020af20ff45652335f84d5f5924e8\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+69
+70        <receiver
+70-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+71            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+71-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+72            android:directBootAware="false"
+72-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+73            android:enabled="true"
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+74            android:exported="true"
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+75            android:permission="android.permission.DUMP" >
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+76            <intent-filter>
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+77                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+78            </intent-filter>
+79            <intent-filter>
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+80                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+81            </intent-filter>
+82            <intent-filter>
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+83                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+84            </intent-filter>
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+86                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Tejal\.gradle\caches\8.11.1\transforms\9ba0904dbaf2d7994e2de01c7c078e7d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+87            </intent-filter>
+88        </receiver>
+89    </application>
+90
+91</manifest>
